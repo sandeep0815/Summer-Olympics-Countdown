@@ -1,0 +1,68 @@
+*{
+          margin: 0;
+          padding: 0;
+}
+
+.rangili{
+          font-family:serif;
+          font-size: 20px;
+          margin-left: 100px;
+          padding-top: 80px;
+          color: aliceblue;
+          font-weight:lighter;
+
+
+}
+.bagula{
+          font-size: 50px;
+          margin-left: 90px;
+          font-family: Verdana, Geneva, Tahoma, sans-serif;
+          color: aliceblue;
+          
+}
+.popcon,.harry{
+          margin-left: 100px;
+          margin-top: 10px;
+          font-family: Verdana, Geneva, Tahoma, sans-serif;
+          color: aliceblue;
+}
+#count{
+     display: inline-block;
+     font-size: 80px;
+     /* margin-left: 35vw; */
+     /* margin-top: 9vh; */
+     color: aliceblue;
+     font-weight: bolder;
+}
+.center{
+          height: 60vh;
+          display: flex;
+          justify-content: center;
+          padding-top: 9rem;
+
+}
+#root{
+          height: 100vh;
+
+          
+}
+body {
+  background: linear-gradient(-45deg, 
+    #d25d5d,   /* red */
+    #db7f34,   /* orange */
+    #d6d324,   /* yellow */
+    #59bc32,   /* green */
+    #32cab0,   /* cyan */
+    #445cd1,   /* blue */
+    #9751e2,   /* violet */
+    #e46fcb    /* pink */
+  );
+  background-size: 400% 400%;
+  animation: rainbowFlow 10s ease-in-out infinite;
+}
+
+@keyframes rainbowFlow {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
